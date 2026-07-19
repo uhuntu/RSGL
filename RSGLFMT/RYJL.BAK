@@ -1,0 +1,41 @@
+@04,(80-14)/2 SAY "人  员  记  录" 
+@05,9 SAY "┌"+REPLICATE("─",29)+"┐"
+@06,9 SAY "│"+REPLICATE("  ",29)+"│"
+@07,9 SAY "│"+REPLICATE("  ",29)+"│"
+@08,9 SAY "│"+REPLICATE("  ",29)+"│"
+@09,9 SAY "│"+REPLICATE("  ",29)+"│"
+@10,9 SAY "│"+REPLICATE("  ",29)+"│"
+@11,9 SAY "│"+REPLICATE("  ",29)+"│"
+@12,9 SAY "│"+REPLICATE("  ",29)+"│"
+@13,9 SAY "│"+REPLICATE("  ",29)+"│"
+@14,9 SAY "│"+REPLICATE("  ",29)+"│"
+@15,9 SAY "│"+REPLICATE("  ",29)+"│"
+@16,9 SAY "│"+REPLICATE("  ",29)+"│"
+@17,9 SAY "│"+REPLICATE("  ",29)+"│"
+@18,9 SAY "│"+REPLICATE("  ",29)+"│"
+@19,9 SAY "│"+REPLICATE("  ",29)+"│"
+@20,9 SAY "└"+REPLICATE("─",29)+"┘"
+@06,11 SAY "工种" GET 工种
+@06,24 SAY "姓名" GET 姓名
+@06,38 SAY "性别" GET 性别
+@06,47 SAY "出生日期   " GET 出生日期
+@07,11 SAY "身份证号码" GET 身份证号码
+@07,38 SAY "籍贯" GET 籍贯
+@07,47 SAY "入党团时间 " GET 入党团时间
+@08,11 SAY "骋用职务" GET 骋用职务
+@09,11 SAY "家庭住址" GET 家庭住址
+@10,11 SAY "介绍人" GET 介绍人
+@10,38 SAY "联系人电话" GET 联系人电话
+@11,11 SAY "视力" GET 视力
+@11,38 SAY "身高" GET 身高
+@11,47 SAY "婚姻状况" GET 婚姻状况
+@12,11 SAY "教育程度" GET 教育程度
+@13,11 SAY "工作经历1" GET 工作经历1
+@14,11 SAY "工作经历2" GET 工作经历2
+@15,11 SAY "工作经历3" GET 工作经历3
+@16,11 SAY "工作经历4" GET 工作经历4
+@17,11 SAY "试用期薪资标准  " GET 试用期薪资
+@18,11 SAY "试用期满薪资标准" GET 期满薪资
+@19,11 SAY "部门编号" GET 部门编号
+@19,47 SAY "工号" GET 工号
+
